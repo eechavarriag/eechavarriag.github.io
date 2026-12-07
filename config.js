@@ -293,7 +293,20 @@ const CONFIG = {
   // =========================================================
 
   mapGallery: [
-    {
+      {
+     image:       "images/projects/final_project_cart.pdf",
+     title:       "Miami Beach Under Rising Seas",
+     course:      "GEOG 248: Cartography",
+     date:        "December 2026",
+     description: `Miami Beach sits only a few feet above sea level. This map shows which areas would flood at 1, 3, 4, and 6 feet 
+                   of sea level rise, following the Southeast Florida Regional Climate Change Compact's 2019 projections and NOAA 
+                   inundation data. The design relies on figure-ground: Miami Beach is the most detailed element, while the mainland 
+                   and water recede into muted grays. A single-hue teal ramp gives the darkest shade to the areas that flood first. 
+                   The layout was inspired by Dr. Kelly's Norfolk flood map in the Washington Post. The model is simplified and 
+                   excludes drainage, seawalls, pumps, and storm surge.`,
+      },
+     
+     {
       image:       "images/projects/bicknell-observation-elevation.jpg",
       title:       "Bicknell's Thrush Observations in New England (1999–2019)",
       course:      "GEOG 365: Advanced Spatial Analysis",
