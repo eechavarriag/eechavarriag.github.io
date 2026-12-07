@@ -228,6 +228,18 @@ const CONFIG = {
 
   projects: [
 
+       {
+     slug:        "climate-gentrification-miami-dade",
+     title:       "Mapping Climate Gentrification Susceptibility in Miami-Dade County",
+     year:        "2026",
+     type:        "Senior Capstone",
+     blurb:       `Mapped where flood exposure, price pressure, and displacement risk overlap across 505 Miami-Dade census tracts, identifying 16 tracts susceptible to climate gentrification. Presented at the 2027 AAG Annual Meeting.`,
+     tags:        ["Spatial Statistics", "Housing", "Sea Level Rise", "Census Data"],
+     thumbnail:   "images/projects/climate-gentrification-poster.png",
+     detailPage:  "project-climate-gentrification.html",
+     featured:    true,
+      },
+     
     {
       slug:        "urban-heat-ann-arbor",
       title:       "Mapping Urban Heat and Tree Equity in Ann Arbor, Michigan",
