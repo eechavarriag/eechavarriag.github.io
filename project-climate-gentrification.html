@@ -1,1 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-page="Mapping Climate Gentrification Susceptibility in Miami-Dade County">Loading...</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
+<header id="site-header" class="site-header"></header>
+
+<main>
+
+  <!-- PROJECT HEAD -->
+  <section class="project-head">
+    <p class="page-eyebrow">Senior capstone · 2026</p>
+    <h1 class="page-title">Mapping Climate Gentrification Susceptibility in Miami-Dade County</h1>
+    <p class="project-subtitle">
+      Where flood exposure, price pressure, and displacement risk meet across
+      505 census tracts, presented at the 2027 AAG Annual Meeting.
+    </p>
+    <ul class="project-meta-row">
+      <li><span class="meta-label">Role</span><span class="meta-value">Researcher &amp; Cartographer</span></li>
+      <li><span class="meta-label">Context</span><span class="meta-value">GEOG 401 Senior Capstone, Dr. David Salisbury</span></li>
+      <li><span class="meta-label">Timeline</span><span class="meta-value">Fall 2026</span></li>
+      <li><span class="meta-label">Methods</span><span class="meta-value">Composite indices, Moran's I, LISA</span></li>
+    </ul>
+  </section>
+
+  <!-- HERO: POSTER -->
+  <section class="project-hero">
+    <figure>
+      <a href="images/projects/climate-gentrification-poster.pdf" target="_blank" rel="noopener">
+        <img src="images/projects/climate-gentrification-poster.png"
+             alt="Research poster: Mapping Climate Gentrification Susceptibility in Miami-Dade County" />
+      </a>
+      <figcaption>
+        Research poster for the 2027 AAG Annual Meeting (New York, NY). Click to open the full-size PDF.
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- THE STORY -->
+  <section class="project-prose">
+
+    <h2 class="prose-h2">The question</h2>
+    <p>
+      Climate gentrification is the idea that the same elevation and flood
+      differences that make places physically vulnerable may also shape
+      housing prices and displacement. Miami-Dade County is one of the
+      lowest-lying coastal metropolitan areas in the U.S., and Southeast
+      Florida is projected to see 10 to 17 inches of sea level rise by 2040
+      and 21 to 54 inches by 2070.
+    </p>
+    <p>
+      I asked which census tracts are susceptible, meaning flood exposure,
+      high price pressure, and high displacement risk all overlap. The study
+      maps susceptibility; it does not test whether climate gentrification
+      has actually occurred.
+    </p>
+
+    <h2 class="prose-h2">What I did</h2>
+    <p>
+      I analyzed 505 census tracts with at least 30 single-family homes in
+      both 2005 and 2025, measuring relative price change in median just
+      value against the countywide rate. I then built two composite indices:
+      a flood susceptibility index (reversed elevation, percent of land in the
+      3 ft sea level rise layer, and percent in a FEMA flood zone) and a
+      displacement risk index (reversed income, poverty, renter share, and
+      rent burden).
+    </p>
+    <p>
+      Tracts were classed High, Moderate, or Low on each index, and I counted
+      how many of the three criteria each tract met. I also tested spatial
+      clustering of price change with global Moran's I and Local Moran's I
+      (LISA).
+    </p>
+
+    <h2 class="prose-h2">What I found</h2>
+    <p>
+      Susceptibility is concentrated in a few places: 290 of 497 scored
+      tracts meet at least one criterion, but only 16 (3.2%) meet all three.
+      Price growth was strongly clustered (Moran's I = 0.44), and median
+      relative price change rose from 1.07 for unexposed tracts to 1.62 for
+      tracts fully exposed to 3 ft of sea level rise.
+    </p>
+    <p>
+      Half of the 16 tracts have no land in the 3 ft layer but sit low and
+      inside flood zones today, so the risk is not only a future concern.
+      Elevation alone did not explain price growth (R² = 0.003), and only one
+      of the 16 tracts sits inside a high-growth cluster, which shows that
+      clusters and the all-three overlap capture different things.
+    </p>
+
+    <h2 class="prose-h2">What I learned</h2>
+    <p>
+      Combining several imperfect measures was more informative than any
+      single one, and being clear about what a map can and cannot claim
+      mattered as much as the analysis itself. The approach is replicable
+      and gives planners and researchers a concrete starting list of tracts,
+      while future work should add sale prices and condominiums, refine flood
+      exposure with 1 ft and 6 ft scenarios, and account for ACS margins of
+      error.
+    </p>
+
+  </section>
+
+  <!-- LINKS / DELIVERABLES -->
+  <section class="project-links-section">
+    <div class="section-head">
+      <span class="section-num">→</span>
+      <h2 class="section-title">Deliverables</h2>
+    </div>
+    <ul class="link-list">
+      <li>
+        <a href="images/projects/climate-gentrification-poster.pdf" target="_blank" rel="noopener" class="link-primary">Research Poster (PDF) →</a>
+        <span class="link-note">2027 AAG Annual Meeting, New York, NY, February 8 to 12, 2027.</span>
+      </li>
+      <li>
+        <a href="images/projects/climate-gentrification-capstone-paper.pdf" target="_blank" rel="noopener" class="link-primary">Full Capstone Paper (PDF) →</a>
+        <span class="link-note">Written for GEOG 401: Geography Senior Capstone, Dr. David Salisbury, December 2026.</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- BACK TO PORTFOLIO -->
+  <section class="project-back">
+    <a href="projects.html" class="link-primary">← Back to all work</a>
+  </section>
+
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="config.js"></script>
+<script src="components.js"></script>
+</body>
+</html>
