@@ -306,7 +306,7 @@ const CONFIG = {
 
   mapGallery: [
       {
-     image:       "images/projects/final_project_cart.pdf",
+     image:       "images/projects/final_project_carto.pdf",
      title:       "Miami Beach Under Rising Seas",
      course:      "GEOG 248: Cartography",
      date:        "December 2026",
